@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کافه بالن | منو</title>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Markazi+Text:wght@700&family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- تعریف سمبل بالن -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bln" viewBox="0 0 100 124">
+    <path fill="currentColor" d="M50 3C24 3 8 22 8 43c0 23 24 35 32 49h20c8-14 32-26 32-49C92 22 76 3 50 3Z"/>
+    <path fill="#7B9AF0" d="M50 3C32 10 25 26 25 43c0 20 12 35 19 49h12c7-14 19-29 19-49C75 26 68 10 50 3Z"/>
+    <path fill="#EEEEEE" d="M50 3c-7 9-10 24-10 40 0 19 5 35 8 49h4c3-14 8-30 8-49 0-16-3-31-10-40Z"/>
+    <path fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round" d="M19 37c2-12 9-20 18-25"/>
+    <path fill="none" stroke="currentColor" stroke-width="2" d="M42 92l3 14M58 92l-3 14M50 92v14"/>
+    <rect x="39" y="105" width="22" height="16" rx="4" fill="currentColor"/>
+    <path stroke="#EEEEEE" stroke-width="2" d="M39 110h22"/>
+  </symbol>
+</svg>
+
+<!-- پس‌زمینه بالن‌ها -->
+<div class="balloons-bg" id="balloons" aria-hidden="true"></div>
+
+<!-- پیش‌نمایش -->
+<section class="preview" id="previewSection"></section>
+
+<!-- منو -->
+<main class="menu-container" id="menuContainer">
+
+  <header class="menu-header">
+    <div class="bunting" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+
+    <div class="emblem" id="emblem" role="img" aria-label="لوگوی کافه بالن">
+      <svg class="deco" viewBox="0 0 200 200">
+        <g fill="#4A6FE0">
+          <path d="M36 58l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+          <path d="M166 42l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+          <circle cx="170" cy="120" r="3"/>
+          <circle cx="30" cy="128" r="4"/>
+        </g>
+        <g fill="#7B9AF0" opacity=".45">
+          <path d="M28 150a12 12 0 0 1 20-9a15 15 0 0 1 26 4a10 10 0 0 1 3 19H36a9 9 0 0 1-8-14Z"/>
+          <path d="M132 154a10 10 0 0 1 17-7a12 12 0 0 1 22 5a9 9 0 0 1-2 17h-32a8 8 0 0 1-5-15Z"/>
+        </g>
+      </svg>
+      <svg class="logo" viewBox="0 0 100 124" style="color:#012DB2"><use href="#bln"/></svg>
+    </div>
+
+    <h1>به کافه بالن خوش آمدید</h1>
+
+    <div class="hours">
+      <p>ساعت کاری</p>
+      <div>
+        <span>۸ الی ۱۴</span>
+        <span>۱۶ الی ۲۱:۳۰</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="category-tabs" id="categoryTabs">
+    <button class="category-tab active" data-category="all"><i aria-hidden="true">🎈</i>همه آیتم‌ها</button>
+    <button class="category-tab" data-category="cold"><i aria-hidden="true">🍹</i>بار سرد</button>
+    <button class="category-tab" data-category="hot"><i aria-hidden="true">☕</i>بار گرم</button>
+    <button class="category-tab" data-category="cake"><i aria-hidden="true">🍰</i>کیک و دسر</button>
+  </nav>
+
+  <div class="items-grid" id="itemsGrid"></div>
+
+  <footer class="menu-footer">
+    <!-- لایه‌های تزئینی -->
+    <div class="footer-pattern" aria-hidden="true"></div>
+    <div class="footer-wave" aria-hidden="true"></div>
+
+    <!-- بالن فرودآمده -->
+    <div class="landing" aria-hidden="true">
+      <svg viewBox="0 0 100 124"><use href="#bln"/></svg>
+    </div>
+
+    <h2>کافه بالن</h2>
+
+    <ul class="contact">
+      <li>
+        <a href="https://www.instagram.com/balloon.cafe.alg?evlk=OHhhMnd4Z29vbWJ4" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M17.5 6.5h.01"/>
+          </svg>
+          <bdi dir="ltr">@balloon.cafe.alg</bdi>
+        </a>
+      </li>
+      <li>
+        <div>
+          <svg viewBox="0 0 24 24" aria-label="تماس">
+            <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/>
+          </svg>
+          <span>-</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <svg viewBox="0 0 24 24" aria-label="آدرس">
+            <path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/>
+            <circle cx="12" cy="10" r="2.5"/>
+          </svg>
+          <span>الیگودرز، پل میلاد، بهزاد ۱۰، ساختمان چشم‌انداز سوم</span>
+        </div>
+      </li>
+    </ul>
+
+    <p class="credit">
+      ساخته شده با <b aria-label="عشق">♥︎</b> توسط محمد حسین طاهری |
+      <a href="tel:09169671445"><bdi dir="ltr">09169671445</bdi></a>
+    </p>
+  </footer>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
